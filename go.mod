@@ -3,7 +3,7 @@ module github.com/containers/psgo
 go 1.26.0
 
 require (
-	github.com/moby/sys/user v0.5.0
+	github.com/moby/sys/user v0.5.1
 	github.com/stretchr/testify v1.12.1
 	go.podman.io/storage v1.65.1
 	golang.org/x/sys v0.50.0
