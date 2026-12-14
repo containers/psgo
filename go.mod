@@ -6,7 +6,7 @@ require (
 	github.com/moby/sys/user v0.5.1
 	github.com/stretchr/testify v1.12.1
 	go.podman.io/storage v1.65.1
-	golang.org/x/sys v0.50.0
+	golang.org/x/sys v0.51.0
 )
 
 require (
